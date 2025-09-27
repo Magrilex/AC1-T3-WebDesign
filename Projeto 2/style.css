@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #808080;
+    transition: background-color 0.3s;
+}
+.placar {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.instrucoes {
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+#resultado {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}

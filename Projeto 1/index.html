@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semáforo com Botão</title>
+    <link rel="stylesheet" href="/Projeto 1/style.css">
+</head>
+<body>
+    <div class="semaforo">
+        <div id="vermelho" class="luz ativo"></div>
+        <div id="amarelo" class="luz"></div>
+        <div id="verde" class="luz"></div>
+    </div>
+    <button onclick="mudarCor()">Mudar Cor</button>
+
+    <script>
+        let estadoAtual = 'vermelho';
+
+        function mudarCor() {
+            // Remove a classe 'ativo' de todas as luzes
+            document.getElementById('vermelho').classList.remove('ativo');
+            document.getElementById('amarelo').classList.remove('ativo');
+            document.getElementById('verde').classList.remove('ativo');
+
+            // Define o próximo estado no ciclo
+            if (estadoAtual === 'vermelho') {
+                estadoAtual = 'verde';
+                document.getElementById('verde').classList.add('ativo');
+            } else if (estadoAtual === 'verde') {
+                estadoAtual = 'amarelo';
+                document.getElementById('amarelo').classList.add('ativo');
+            } else {
+                estadoAtual = 'vermelho';
+                document.getElementById('vermelho').classList.add('ativo');
+            }
+        }
+    </script>
+</body>
+</html>
